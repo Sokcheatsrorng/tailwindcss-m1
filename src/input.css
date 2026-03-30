@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+
+@theme{
+    --spacing-mypadding: 60px;
+    --spacing-mymargin: 82px;
+    --font-moul: "Moul", serif;
+
+}
